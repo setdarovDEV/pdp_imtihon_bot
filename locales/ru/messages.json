@@ -1,0 +1,19 @@
+{
+    "welcome": "🍽 <b>Добро пожаловать в наш ресторан!</b>\n\nTilni tanlang / Выберите язык / Choose language:",
+    "main_menu": "🏠 <b>Главное меню</b>\n\nВыберите один из вариантов:",
+    "menu_button": "🍽 Меню ресторана",
+    "contact_button": "📞 Связаться с нами",
+    "change_language": "🌐 Изменить язык",
+    "back": "⬅️ Назад",
+    "main_menu_button": "🏠 Главное меню",
+    "contact_info": "📞 <b>Связаться с нами</b>\n\n☎️ Телефон: {phone}\n\n📍 Позвоните нам или посетите!",
+    "select_category": "📂 <b>Выберите категорию:</b>",
+    "select_food": "🍴 <b>{category}</b>\n\nВыберите блюдо:",
+    "food_info": "🍴 <b>{name}</b>\n\n📝 {description}\n\n💰 Цена: {price} сум",
+    "no_description": "Описание отсутствует",
+    "language_changed": "✅ Язык изменен: Русский",
+    "language_uz": "🇺🇿 O'zbek tili",
+    "language_ru": "🇷🇺 Русский язык",
+    "language_en": "🇬🇧 English",
+    "select_language": "🌐 <b>Выберите язык:</b>"
+}

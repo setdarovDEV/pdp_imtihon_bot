@@ -1,0 +1,19 @@
+{
+    "welcome": "🍽 <b>Restoranimizga xush kelibsiz!</b>\n\nTilni tanlang / Выберите язык / Choose language:",
+    "main_menu": "🏠 <b>Asosiy menyu</b>\n\nQuyidagilardan birini tanlang:",
+    "menu_button": "🍽 Restoran menyusi",
+    "contact_button": "📞 Biz bilan bog'lanish",
+    "change_language": "🌐 Tilni o'zgartirish",
+    "back": "⬅️ Orqaga",
+    "main_menu_button": "🏠 Asosiy menyu",
+    "contact_info": "📞 <b>Biz bilan bog'lanish</b>\n\n☎️ Telefon: {phone}\n\n📍 Bizga qo'ng'iroq qiling yoki tashrif buyuring!",
+    "select_category": "📂 <b>Kategoriyani tanlang:</b>",
+    "select_food": "🍴 <b>{category}</b>\n\nTaomni tanlang:",
+    "food_info": "🍴 <b>{name}</b>\n\n📝 {description}\n\n💰 Narxi: {price} so'm",
+    "no_description": "Tavsif mavjud emas",
+    "language_changed": "✅ Til o'zgartirildi: O'zbek tili",
+    "language_uz": "🇺🇿 O'zbek tili",
+    "language_ru": "🇷🇺 Русский язык",
+    "language_en": "🇬🇧 English",
+    "select_language": "🌐 <b>Tilni tanlang:</b>"
+}
